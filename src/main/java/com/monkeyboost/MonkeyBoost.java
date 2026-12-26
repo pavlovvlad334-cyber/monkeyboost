@@ -10,5 +10,6 @@ public class MonkeyBoost {
 
     public MonkeyBoost(IEventBus modEventBus) {
         NeoForge.EVENT_BUS.addListener(MonkeyBrain::onEntityTick);
+        NeoForge.EVENT_BUS.addListener(MonkeyBrain::onDrops);
     }
 }
